@@ -1,0 +1,22 @@
+{
+  "id": "com.keyer.window-manager",
+  "name": "window-manager",
+  "title": "System Preferences",
+  "version": "1.0.0",
+  "description": "Open macOS System Preferences",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "commands": [
+    {
+      "name": "Maximize Window",
+      "desc": "Maximize the current window"
+    }
+  ],
+  "devDependencies": {
+    "keyerext": "file:../../packages/keyerext",
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
