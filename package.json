@@ -3,7 +3,7 @@
   "name": "window-manager",
   "title": "System Preferences",
   "version": "1.0.0",
-  "description": "Open macOS System Preferences",
+  "desc": "Open macOS System Preferences",
   "main": "dist/index.js",
   "scripts": {
     "build": "tsc"
