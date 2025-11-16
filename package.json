@@ -1,8 +1,8 @@
 {
   "icon": "😄",
   "name": "window-manager",
-  "title": "System Preferences",
-  "version": "1.0.0",
+  "title": "Window Manager",
+  "version": "1.0.4",
   "desc": "Open macOS System Preferences",
   "main": "dist/index.js",
   "scripts": {
